@@ -2,6 +2,10 @@
 
 > 基于 `dingtalk_workspace` MCP 的可复用钉钉办公自动化命令模板集合。
 
+[![Release](https://img.shields.io/github/v/release/XucroYuri/dingtalk-office-automation-templates)](https://github.com/XucroYuri/dingtalk-office-automation-templates/releases)
+[![License](https://img.shields.io/github/license/XucroYuri/dingtalk-office-automation-templates)](LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/XucroYuri/dingtalk-office-automation-templates)](https://github.com/XucroYuri/dingtalk-office-automation-templates/commits/main)
+
 [English](README.md) · [贡献指南](CONTRIBUTING.md) · [许可证](LICENSE) · [版本说明](RELEASE-v0.1.0.md)
 
 ## 项目简介
@@ -87,12 +91,39 @@ dws auth login
 - 先起草或总结，再执行变更
 - 写操作尽量保留确认或预览步骤
 
+## 示例入口
+
+### 钉钉单平台路由
+
+```text
+Use commands/dingtalk/workspace.md to summarize my pending OA approvals and draft a follow-up DING.
+```
+
+### 中文办公路由
+
+```text
+使用 commands/office/approval-zh.md 汇总待我审批的钉钉流程，并给出催办建议。
+```
+
 ## 适用场景
 
 - 为钉钉办公助手构建能力模板包
 - 汇总审批、待办、日程信息
 - 标准化 DING 和聊天消息起草流程
 - 复用 MCP 驱动的办公自动化命令模板
+
+## 适合谁
+
+- 正在构建钉钉自动化助手的团队
+- 基于 MCP 维护办公工具链的开发者
+- 需要中文审批与消息入口的运营或流程团队
+- 希望把办公自动化命令沉淀为模板资产的开发者
+
+## 不适合谁
+
+- 只需要原始 API 封装、不需要模板层的项目
+- 一次性脚本场景
+- 完全不依赖 `dingtalk_workspace` MCP 的运行环境
 
 ## MCP 基础能力
 
@@ -119,6 +150,10 @@ dws auth login
 - 中英文文档同步维护
 
 详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 安全说明
+
+如果你发现安全问题或模板误用风险，请查看 [SECURITY.md](SECURITY.md)。
 
 ## 许可证
 

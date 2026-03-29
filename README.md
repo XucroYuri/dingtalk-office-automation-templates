@@ -2,6 +2,10 @@
 
 > Reusable DingTalk office automation templates built on top of the `dingtalk_workspace` MCP server.
 
+[![Release](https://img.shields.io/github/v/release/XucroYuri/dingtalk-office-automation-templates)](https://github.com/XucroYuri/dingtalk-office-automation-templates/releases)
+[![License](https://img.shields.io/github/license/XucroYuri/dingtalk-office-automation-templates)](LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/XucroYuri/dingtalk-office-automation-templates)](https://github.com/XucroYuri/dingtalk-office-automation-templates/commits/main)
+
 [中文文档](README.zh-CN.md) · [Contributing](CONTRIBUTING.md) · [License](LICENSE) · [Release Notes](RELEASE-v0.1.0.md)
 
 ## Overview
@@ -87,12 +91,39 @@ dws auth login
 - draft or summarize before mutation
 - confirm or preview write actions whenever possible
 
+## Example Entry Points
+
+### DingTalk Workspace Routing
+
+```text
+Use commands/dingtalk/workspace.md to summarize my pending OA approvals and draft a follow-up DING.
+```
+
+### Chinese Office Routing
+
+```text
+使用 commands/office/approval-zh.md 汇总待我审批的钉钉流程，并给出催办建议。
+```
+
 ## Typical Usage Scenarios
 
 - building a DingTalk assistant command pack
 - summarizing approvals, todos, and schedules
 - drafting DINGs or operational chat messages
 - standardizing MCP-based office automation flows
+
+## Who This Is For
+
+- teams building DingTalk automation assistants
+- MCP-based office tooling maintainers
+- operators who need Chinese command entry points for approvals and messaging
+- developers standardizing reusable office command templates
+
+## Who This Is Not For
+
+- projects that only need raw API wrappers
+- one-off scripts with no reuse strategy
+- environments that do not use the `dingtalk_workspace` MCP server
 
 ## MCP Baseline
 
@@ -119,6 +150,10 @@ Contributions are welcome if they preserve:
 - alignment between English and Chinese documentation
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
+
+## Security
+
+If you discover a security issue or a template misuse risk, see [SECURITY.md](SECURITY.md).
 
 ## License
 
