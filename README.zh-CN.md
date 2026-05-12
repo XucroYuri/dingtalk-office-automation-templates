@@ -158,3 +158,8 @@ Use commands/dingtalk/workspace.md to summarize my pending OA approvals and draf
 ## 许可证
 
 本仓库使用 MIT License，见 [LICENSE](LICENSE)。
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=XucroYuri/dingtalk-office-automation-templates&type=Date)](https://star-history.com/#XucroYuri/dingtalk-office-automation-templates&Date)
+
